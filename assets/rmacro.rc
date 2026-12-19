@@ -1,0 +1,26 @@
+// Windows resources: the icon (ID 1, also used for the window) and version info.
+1 ICON "icon.ico"
+
+1 VERSIONINFO
+FILEVERSION     0,1,0,0
+PRODUCTVERSION  0,1,0,0
+FILEOS          0x40004
+FILETYPE        0x1
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "FileDescription", "RMacro"
+            VALUE "FileVersion", "0.1.0"
+            VALUE "ProductName", "RMacro"
+            VALUE "ProductVersion", "0.1.0"
+            VALUE "OriginalFilename", "RMacro.exe"
+            VALUE "InternalName", "RMacro"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END

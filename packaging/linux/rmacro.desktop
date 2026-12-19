@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=RMacro
+GenericName=Macro Recorder
+Comment=Record and replay keyboard & mouse input
+Exec=RMacro
+Icon=rmacro
+Terminal=false
+Categories=Utility;
+Keywords=macro;recorder;automation;keyboard;mouse;autoclicker;
+StartupWMClass=rmacro

@@ -1,0 +1,59 @@
+[package]
+name = "rmacro"
+version = "0.1.0"
+edition = "2024"
+description = "Keyboard & mouse macro recorder/player with a GUI (Linux + Windows)"
+
+# The GUI is egui drawn by a small CPU rasterizer (src/render.rs) into a softbuffer
+# surface. No OpenGL/Vulkan/Direct3D, so no GPU driver gets loaded into the process,
+# which is where most of the memory of a typical GUI app goes.
+[[bin]]
+name = "RMacro"
+path = "src/main.rs"
+
+[dependencies]
+egui = { version = "0.38", default-features = false, features = ["default_fonts"] }
+egui-winit = { version = "0.38", default-features = false, features = ["wayland", "x11"] }
+winit = { version = "0.30", default-features = false, features = [
+    "rwh_06",
+    "x11",
+    "wayland",
+    "wayland-dlopen",
+    "wayland-csd-adwaita-notitle",
+] }
+softbuffer = { version = "0.4", default-features = false, features = [
+    "x11",
+    "x11-dlopen",
+    "wayland",
+    "wayland-dlopen",
+] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+rfd = { version = "0.18", default-features = false, features = ["xdg-portal"] }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+evdev = "0.13"
+libc = "0.2"
+
+[target.'cfg(windows)'.dependencies]
+# Same version egui-winit already uses. Hooks, Raw Input, SendInput, local time.
+windows-sys = { version = "0.61", features = [
+    "Win32_Foundation",
+    "Win32_Security",
+    "Win32_System_LibraryLoader",
+    "Win32_System_SystemInformation",
+    "Win32_System_Threading",
+    "Win32_UI_Input",
+    "Win32_UI_Input_KeyboardAndMouse",
+    "Win32_UI_WindowsAndMessaging",
+] }
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
+
+[build-dependencies]
+embed-resource = "3.0.12"
