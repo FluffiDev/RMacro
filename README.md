@@ -39,17 +39,6 @@
   which keeps long recordings small.
 - Safety: keys and buttons still held when playback stops are released, so nothing gets stuck.
 
-## Build
-
-```sh
-cargo build --release
-# -> target/release/RMacro   (RMacro.exe on Windows)
-```
-
-### Linux build dependencies
-Usually already present on a desktop system: a C toolchain, `libxkbcommon`, `wayland` and X11 libraries
-(Debian/Ubuntu: `sudo apt install build-essential libxkbcommon-dev libwayland-dev libx11-dev`).
-
 ### Install on Linux (app launcher entry and icon)
 ```sh
 packaging/linux/install.sh            # installs to ~/.local/bin + your app menu
