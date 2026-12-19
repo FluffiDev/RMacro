@@ -9,6 +9,8 @@
   Record once, replay as often as you like, with loops, speed control and global hotkeys. Uses about 15 MB of RAM.
 </p>
 
+<img width="1249" height="1359" alt="image" src="https://github.com/user-attachments/assets/465d70cf-dda6-4f18-9020-834a8339b6ac" />
+
 ## Features
 
 - **Modern dark interface:** big Record / Play buttons, a live status pill and progress bar, toggle switches,
