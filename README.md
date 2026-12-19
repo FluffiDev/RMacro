@@ -1,3 +1,4 @@
+<img width="1280" height="640" alt="social-preview" src="https://github.com/user-attachments/assets/d7672d2f-88e6-458b-ab65-7225a84a15a9" />
 <p align="center">
   <img src="assets/icon-256.png" width="128" height="128" alt="RMacro logo">
 </p>
