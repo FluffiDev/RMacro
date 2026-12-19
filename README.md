@@ -1,4 +1,3 @@
-![RMacro](assets/social-preview.jpg)
 <p align="center">
   <img src="assets/icon-256.png" width="128" height="128" alt="RMacro logo">
 </p>
