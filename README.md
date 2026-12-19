@@ -129,14 +129,3 @@ sudo udevadm control --reload-rules && sudo udevadm trigger
   RGBA logo that's embedded in the binary). Replace the source image and rerun the script to change it.
 - UI icons are drawn with shapes (no icon font). The UI font is [Inter](https://rsms.me/inter/), Latin subset,
   embedded in the binary. Inter is licensed under the SIL Open Font License; see `assets/Inter-LICENSE.txt`.
-# RMacro
-# RMacro
-# RMacro
-# RMacro
-# RMacro
-# RMacro
-# RMacro
-# RMacro
-# RMacro
-# RMacro
-# RMacro
